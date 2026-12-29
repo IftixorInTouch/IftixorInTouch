@@ -1,24 +1,8 @@
-# Iftixor Shukursalimov
+<img src="./profile-header.svg" width="100%" alt="Iftixor Shukursalimov — Senior Python Engineer" />
 
-**Senior Python Engineer** at Beeline Uzbekistan in Tashkent. I build services that provision cloud resources and calculate daily charges from usage data.
+<p align="center">I build APIs for cloud billing and infrastructure automation at <strong>Beeline Uzbekistan</strong>.</p>
 
-[LinkedIn](https://www.linkedin.com/in/iftixor-shukursalimov-009b86173/) · [Telegram](https://t.me/shukur_salimov)
-
-## Selected engineering work
-
-- **API performance** — Cut PostgreSQL query times from 500 ms to under 200 ms by tuning queries and indexes.
-- **Real-time updates** — Reduced delayed notifications by 90% with Django Channels and WebSockets.
-- **Monitoring** — Built Grafana dashboards backed by ClickHouse to trace request errors and spot traffic spikes.
-
-## Tools I use
-
-| Area | Technologies |
-| --- | --- |
-| Backend | Python, Django, FastAPI, Django REST Framework |
-| Data and background jobs | PostgreSQL, Redis, Celery, RabbitMQ |
-| Deployment and monitoring | Docker, Kubernetes, GitLab CI/CD, Grafana, ClickHouse |
-
-## Education
-
-- **MS in AI and Business Transformation** — American University of Technology, 2025–2027 (expected)
-- **BSc in Applied Mathematics and Computer Science** — Lomonosov Moscow State University, 2024
+<p align="center">
+  <a href="https://www.linkedin.com/in/iftixor-shukursalimov-009b86173/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-544095?style=for-the-badge" /></a>&nbsp;&nbsp;
+  <a href="https://t.me/shukur_salimov"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-24203B?style=for-the-badge&logo=telegram&logoColor=DCCAFF" /></a>
+</p>
