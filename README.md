@@ -1,46 +1,24 @@
-###  Hi there, I'm Iftixor professional FullStack web developer from Tashkent.
+# Iftixor Shukursalimov
 
-[![](https://img.shields.io/badge/-Telegram-FFF?&logo=Telegram)](https://t.me/shukur_salimov)
+**Senior Python Engineer** at Beeline Uzbekistan in Tashkent. I build services that provision cloud resources and calculate daily charges from usage data.
 
-### Languages
+[LinkedIn](https://www.linkedin.com/in/iftixor-shukursalimov-009b86173/) · [Telegram](https://t.me/shukur_salimov)
 
-![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
+## Selected engineering work
 
-### Technologies
+- **API performance** — Cut PostgreSQL query times from 500 ms to under 200 ms by tuning queries and indexes.
+- **Real-time updates** — Reduced delayed notifications by 90% with Django Channels and WebSockets.
+- **Monitoring** — Built Grafana dashboards backed by ClickHouse to trace request errors and spot traffic spikes.
 
-![](https://img.shields.io/badge/-Django-000?&logo=Django)
-![](https://img.shields.io/badge/-FastAPI-000?&logo=FastAPI)
-![](https://img.shields.io/badge/-Docker-000?&logo=Docker)
-![](https://img.shields.io/badge/-PostgreSQL-000?&logo=PostgreSQL)
-![](https://img.shields.io/badge/-Git-000?&logo=Git)
-![](https://img.shields.io/badge/-Nginx-000?&logo=Nginx)
+## Tools I use
 
-### Other
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, Django, FastAPI, Django REST Framework |
+| Data and background jobs | PostgreSQL, Redis, Celery, RabbitMQ |
+| Deployment and monitoring | Docker, Kubernetes, GitLab CI/CD, Grafana, ClickHouse |
 
-![](https://img.shields.io/badge/-CI/CD-000?&logo=CI/CD)
-![](https://img.shields.io/badge/-Jenkins-000?&logo=Jenkins)
-![](https://img.shields.io/badge/-Kubernetes-000?&logo=Kubernetes)
-![](https://img.shields.io/badge/-LoadBalancing-000?&logo=LoadBalancing)
-![](https://img.shields.io/badge/-Testing-000?&logo=Testing)
+## Education
 
-<p align="center"> 
-  Visitor count<br>
-  <a href="">
-    <img src="https://profile-counter.glitch.me/IftixorInTouch/count.svg" />
-  </a>
-</p>
-
-<!--
-**IftixorInTouch/IftixorInTouch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **MS in AI and Business Transformation** — American University of Technology, 2025–2027 (expected)
+- **BSc in Applied Mathematics and Computer Science** — Lomonosov Moscow State University, 2024
